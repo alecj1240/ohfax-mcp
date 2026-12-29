@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ohfax",
+  "version": "1.0.0",
+  "description": "Fax a PDF to any US or Canadian fax number from Hermes. $2 per fax, up to 100 pages. No account or API key: you pay by card on a Stripe page before anything is sent.",
+  "author": {
+    "name": "Oh Fax",
+    "email": "support@ohfax.com",
+    "url": "https://ohfax.com"
+  },
+  "homepage": "https://ohfax.com/docs/mcp?utm_source=hermes",
+  "repository": "https://github.com/alecj1240/ohfax-mcp",
+  "license": "MIT",
+  "keywords": ["fax", "send a fax", "fax a pdf", "online fax", "receive a fax", "mcp"],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "ohfax": { "trust": "untrusted" }
+      }
+    }
+  }
+}
